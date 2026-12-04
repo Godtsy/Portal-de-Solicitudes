@@ -1,0 +1,13 @@
+{
+  "app.title": "Portal de Solicitudes",
+  "nav.home": "Inicio",
+  "nav.requests": "Solicitudes",
+  "common.language": "Idioma",
+  "common.theme": "Tema",
+  "common.theme.light": "Claro",
+  "common.theme.dark": "Oscuro",
+  "common.theme.system": "Sistema",
+  "home.greeting": "Hola",
+  "error.generic": "Ocurrió un error. Intenta de nuevo.",
+  "error.service_unavailable": "El servicio no está disponible. Intenta de nuevo."
+}
