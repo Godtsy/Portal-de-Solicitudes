@@ -1,0 +1,13 @@
+{
+  "app.title": "Request Portal",
+  "nav.home": "Home",
+  "nav.requests": "Requests",
+  "common.language": "Language",
+  "common.theme": "Theme",
+  "common.theme.light": "Light",
+  "common.theme.dark": "Dark",
+  "common.theme.system": "System",
+  "home.greeting": "Hello",
+  "error.generic": "Something went wrong. Please try again.",
+  "error.service_unavailable": "The service is unavailable. Please try again."
+}

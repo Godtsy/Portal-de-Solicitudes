@@ -1,3 +1,17 @@
 
 # FVM Version Cache
 .fvm/
+
+# Flutter/Dart generated
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# IDE
+.idea/
+*.iml
+
+# Logs
+*.log
