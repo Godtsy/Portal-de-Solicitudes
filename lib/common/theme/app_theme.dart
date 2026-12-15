@@ -4,9 +4,9 @@ import 'package:google_fonts/google_fonts.dart';
 import '../../resources/colors.dart';
 
 abstract final class AppTheme {
-  static ThemeData theme(final BuildContext context) => _build(Brightness.light);
+  static ThemeData theme() => _build(Brightness.light);
 
-  static ThemeData darkTheme(final BuildContext context) => _build(Brightness.dark);
+  static ThemeData darkTheme() => _build(Brightness.dark);
 
   static ThemeData _build(final Brightness brightness) {
     final bool isDark = brightness == Brightness.dark;

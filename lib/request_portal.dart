@@ -30,8 +30,8 @@ class RequestPortal extends StatelessWidget {
               routerConfig: appRouter,
               onGenerateTitle: (final BuildContext context) =>
                   context.translate('app.title'),
-              theme: AppTheme.theme(context),
-              darkTheme: AppTheme.darkTheme(context),
+              theme: AppTheme.theme(),
+              darkTheme: AppTheme.darkTheme(),
               themeMode: themeMode,
               locale: locale,
               supportedLocales: AppTranslations.supportedLocales,
